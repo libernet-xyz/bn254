@@ -1,0 +1,17 @@
+[package]
+name = "starkom-bn254"
+version = "1.0.0"
+description = "Scalar field of the BN254 elliptic curve."
+license = "Apache-2.0"
+repository = "https://github.com/libernet-xyz/bn254.git"
+readme = "README.md"
+edition = "2024"
+
+[package.metadata.docs.rs]
+all-features = true
+
+[lib]
+crate-type = ["rlib", "cdylib"]
+
+[dependencies]
+starkom-ff = "5.0.2"
